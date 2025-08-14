@@ -1,0 +1,43 @@
+body{
+    background-image: url(img/image.png);
+  background-size: cover;
+    background-repeat: no-repeat;
+  
+}
+h1{
+    color: rgb(95, 186, 224);
+}
+button{
+background: rgb(115, 152, 204);
+
+}
+input{
+    font-size: 20px;
+
+}
+button{
+    font-size:20px ;
+}
+h1{
+    font-size: 50px;
+    font-weight: 900;
+}
+input{
+    border-radius:50px ;
+   padding: 8px;
+   margin: 5px;
+   border: rebeccapurple;
+}
+input :focus{
+    outline: 3px solid red;
+}
+button{
+    background: #824caf;
+    color:white;
+    cursor: pointer;
+    font-weight: 900;
+}
+button :hover{
+    background:#4caf50
+     ;
+}
